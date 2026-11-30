@@ -1,9 +1,9 @@
 import "./index.css"
 import {BrowserRouter, Routes, Route} from "react-router-dom";
+import Navbar from "./Components/Header";
 import Home from "./Pages/Home";
+import Projects from "./Pages/Projects";
 import ProjectTemplate from "./Pages/ProjectTemplate";
-import Events from "./Pages/Events";
-import Navbar from "./Components/Navbar";
 
 function App() {
   return (
@@ -12,8 +12,8 @@ function App() {
     <Navbar></Navbar>
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/projects" element={<Projects />}/>
         <Route path="/project" element={<ProjectTemplate />} />
-        <Route path="/events" element={<Events />} />
       </Routes>
     </BrowserRouter>
     </>

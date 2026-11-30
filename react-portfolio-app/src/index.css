@@ -12,6 +12,9 @@ h1 {
   font-style: normal;
   font-weight: 600;
   font-size: 52px;
+  text-align: center;
+  text-transform: uppercase;
+  margin: 2em auto;
 }
 h2 {
   font-family: "Space Grotesk", sans-serif;
@@ -29,6 +32,11 @@ h3 {
 span {
   font-weight: 400;
   font-size: 12px;
+}
+.blue {
+  font-weight: 600;
+  font-size: 52px;
+  color: #0009FF;
 }
 .btn {
   font-size: 15px;
