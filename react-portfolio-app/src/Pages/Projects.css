@@ -1,3 +1,20 @@
 .projects-container {
   margin: 1em auto;
+  text-align: center;
+}
+.projects-title {
+  margin-bottom: 0.5em;
+}
+.prev-projects {
+  background-color: #fff;
+  border: 1px solid hotpink;
+  border-radius: 50px;
+  color: hotpink;
+  text-decoration: none;
+  padding: 0.5em 1em;
+  margin-bottom: 3em;
+}
+.prev-projects:hover {
+  color: rgb(255, 22, 139);
+  background-color: rgb(255, 230, 234);
 }
