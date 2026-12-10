@@ -4,6 +4,7 @@ import Navbar from "./Components/Header";
 import Home from "./Pages/Home";
 import Projects from "./Pages/Projects";
 import ProjectTemplate from "./Pages/ProjectTemplate";
+import TestCode from "./Components/test-code";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/projects" element={<Projects />}/>
         <Route path="/project" element={<ProjectTemplate />} />
+        <Route path="/test" element={<TestCode />} />
       </Routes>
     </BrowserRouter>
     </>
