@@ -1,6 +1,7 @@
 import Preview from "../Components/Preview";
 import Database from "../data/Database";
 import "./Projects.css";
+import Popup from "../Components/Popup";
 import { useState } from "react";
 
 function Projects () {
@@ -12,9 +13,17 @@ function Projects () {
       setPreview(true);
     }
   }
+  
+  const [selectedProject, setSelectedProject] = useState(null);
+  function openPopup (project) {
+    setSelectedProject(project);
+  }
+  function closePopup () {
+    setSelectedProject(null);
+  }
 
   function createPreview (project) {
-    return <Preview key={project.id} project={project} />;
+    return <Preview key={project.id} project={project} onOpen={openPopup}/>;
   }
 
   return (
@@ -27,6 +36,7 @@ function Projects () {
           {Database.map(createPreview)}
         </div>
       ) : ""}
+      {selectedProject && <Popup project={selectedProject} onClose={closePopup} />}
     </section>
   )
 }
