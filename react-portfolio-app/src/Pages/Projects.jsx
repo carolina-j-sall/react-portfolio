@@ -5,15 +5,6 @@ import Popup from "../Components/Popup";
 import { useState } from "react";
 
 function Projects () {
-  const [preview, setPreview] = useState(false); // useState hook for toggle preview state, default set to false = not display
-  const togglePreview = () => { // toggle between false and true
-    if (preview) {
-      setPreview(false);
-    } else {
-      setPreview(true);
-    }
-  }
-  
   const [selectedProject, setSelectedProject] = useState(null);
   function openPopup (project) {
     setSelectedProject(project);
@@ -29,13 +20,7 @@ function Projects () {
   return (
     <section className="projects-container">
       <h1 className="projects-title">Projects</h1>
-      <button className="prev-projects" onClick={togglePreview}>Preview projects</button>
-      {preview ? ( // the div wrapped in a ternary to display or not display
-        <div>
-          <hr />
-          {Database.map(createPreview)}
-        </div>
-      ) : ""}
+      {Database.map(createPreview)}
       {selectedProject && <Popup project={selectedProject} onClose={closePopup} />}
     </section>
   )
