@@ -23,9 +23,9 @@ const Database = [
     summary: "Ever wondered what goes on behind the scenes when you vote in a TV show? The production company FremantleMedia, behind the hit TV show Masked Singer, uses SMS to collect votes in their program.",
     role: "Product designer",
     link: "#",
-    solution: "The audience coordinator in the production can prepare a question ...",
+    solution: "Our goal was to create an accessible, scalable, and reliable way to collect hundreds of votes—in just a few minutes, under the time pressure of filming. Since Masked Singer is a show divided into different rounds, there isn’t just one voting session per episode, but two. The first part can be prepared, but the second part is more time-sensitive. Here’s how it works: The audience coordinator in the production can prepare a question during the first part of the episode. All they have to do is to go in to the SMS voting platform and create their SMS question before it needs to go out to the panel. This is what it will look like when you enter the SMS platform, you’ll get asked to create a SMS campaign straight away.",
     challenges: "Challenge 1, Challenge 2, Challenge 3",
-    learned: "The voting functioned smoothly throughout ...",
+    learned: "The voting functioned smoothly throughout the remainder of the 2024 season and was used in several episodes. Fremantle was so satisfied with our assistance that they reached out for a follow-up the following year, where we received another assignment from them to further develop the service together. That’s when Eja Höglund joined as a developer and was able to give the solution a facelift in the form of a more thoughtful UI and UX.",
   },
   {
     id: "ping",
