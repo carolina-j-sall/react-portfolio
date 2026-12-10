@@ -11,13 +11,13 @@ function Preview (props) {
 
    return (
 		<div className="previewCard">
-			<img src={props.image} alt="profile picture icon" className="previewImg"/>
-			<p className="previewTags">{props.tags.map(createTag)}</p>
-      <h2 className="previewTitle">{props.title}</h2>
-			<p className="previewDesc">{props.desc}</p>
+			<img src={props.project.screenshot} alt={props.project.title} className="previewImg"/>
+			<p className="previewTags">{props.project.tech.map(createTag)}</p>
+      <h2 className="previewTitle">{props.project.title}</h2>
+			<p className="previewDesc">{props.project.summary}</p>
       <button className="btn previewBtn">Read more</button>
 		</div>
 	)
 };
 
-export default Preview
+export default Preview;

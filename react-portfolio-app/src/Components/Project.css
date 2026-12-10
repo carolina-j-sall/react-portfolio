@@ -1,3 +1,6 @@
+/* TODO: 
+Your .projectBtn CSS should still work on the <a>, but links are inline by default, so you may need display: inline-block; on it. */
+
 .projectArticle {
   width: 800px;
   border: 1px solid red;

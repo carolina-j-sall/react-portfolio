@@ -11,22 +11,21 @@ function Project (props) {
 
   return (
     <article className="projectArticle">
-      <img src={props.image} alt="screenshot of project" className="projectFullImg"/>
+      <img src={props.project.screenshot} alt={props.project.title} className="projectFullImg"/>
       <div className="projectContainer">
-        <h1 className="projectTitle">{props.title}</h1>
-        <p className="projectDesc">{props.desc}</p>
+        <h1 className="projectTitle">{props.project.title}</h1>
+        <p className="projectDesc">{props.project.summary}</p>
         <aside className="projectDetails">
-          <p className="projectRole">Role: {props.role}</p>
-          <p className="projectTags">{props.tags.map(createTag)}</p>
-          <a src={props.link} targer="_blank" className="projectLink">
-            <button className="btn projectBtn">Project link</button></a>
+          <p className="projectRole">Role: {props.project.role}</p>
+          <p className="projectTags">{props.project.tech.map(createTag)}</p>
+          <a href={props.project.link} target="_blank" className="btn projectBtn">Project link</a>
         </aside>
-        <p className="projectChallenges">{props.challenges}</p>
-        <p className="projectText">{props.text}</p>
-        <p className="projectLessons">{props.lessons}</p>
+        <p className="projectChallenges">{props.project.challenges}</p>
+        <p className="projectText">{props.project.solution}</p>
+        <p className="projectLessons">{props.project.learned}</p>
       </div>
     </article>
   )
 }
 
-export default Project
+export default Project;
