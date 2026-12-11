@@ -18,3 +18,28 @@
   color: rgb(255, 22, 139);
   background-color: rgb(255, 230, 234);
 }
+
+/* CSS from Claude for the searchbar: */
+
+.projects-search {
+  display: block;
+  width: 90%;
+  max-width: 400px;
+  padding: 0.6em 1.2em;
+  margin: 0 auto 2em auto;
+  border: 1px solid hotpink;
+  border-radius: 50px;
+  font-family: inherit;
+  font-size: 16px;
+  color: hotpink;
+  background-color: #fff;
+  outline: none;
+}
+
+.projects-search::placeholder {
+  color: rgba(255, 105, 180, 0.6);
+}
+
+.projects-search:focus {
+  box-shadow: 4px 4px 2px hotpink;
+}
